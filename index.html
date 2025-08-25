@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapRoast 🔥</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Page 1 -->
+  <section id="page1" class="page active">
+    <div class="center-box">
+      <h1 class="title">🔥 Welcome to SnapRoast 🔥</h1>
+      <p class="subtitle">Roast + Advice → Made for Reels & Status</p>
+      <button id="enterBtn">Enter RoastVerse 🚀</button>
+    </div>
+  </section>
+
+  <!-- Page 2 -->
+  <section id="page2" class="page">
+    <div class="generator-box">
+      <h2 class="gen-title">SnapRoast Generator</h2>
+      <input type="text" id="nameInput" placeholder="Enter your name">
+      <button id="generateBtn">Generate Roast + Advice</button>
+
+      <div id="outputCard" class="card">
+        <p id="roastText"></p>
+        <span class="watermark">Made with SnapRoast ✨</span>
+      </div>
+
+      <!-- Share Options -->
+      <div class="share-buttons">
+        <button onclick="shareWhatsApp()">WhatsApp</button>
+        <button onclick="shareInstagram()">Instagram</button>
+        <button onclick="shareTwitter()">Twitter</button>
+        <button onclick="shareFacebook()">Facebook</button>
+        <button onclick="shareCopy()">Copy</button>
+        <button onclick="downloadImage()">⬇️ Download</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- html2canvas for download -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
